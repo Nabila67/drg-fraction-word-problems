@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "DRG: Diagnose-Retrieve-Generate for misconception-targeted fraction word problems (code)"
+authors:
+  - family-names: Khodeir
+    given-names: Nabila Ahmed
+    orcid: "https://orcid.org/0009-0005-8537-2464"
+    affiliation: "Electronics Research Institute, Cairo, Egypt"
+license: MIT
